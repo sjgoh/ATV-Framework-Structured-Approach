@@ -1,8 +1,6 @@
 # Additional Information
 
-This repository provides additional information and supporting materials associated with the research paper:
-
-**Assess-Teach-Validate (ATV) Framework: A Structured Approach to Prompt Engineering for Exploring System Design with Large Language Model**
+This repository provides additional information and supporting materials associated with the research paper: _**Assess-Teach-Validate (ATV) Framework: A Structured Approach to Prompt Engineering for Exploring System Design with Large Language Model**_
 
 The materials presented here include figures, diagrams, and supplementary explanations that were not included in the submitted manuscript due to space limitations.
 
@@ -10,11 +8,19 @@ These materials are intended to provide further context and support the methodol
 
 ## Additional Figures
 
-### Access-Teach-Validate Framework 
-
+### <ins>Access-Teach-Validate Framework</ins>
+#### Access Step
 <p align="center">
   <img src="figures/two_step_prompting_flow_detailed.png" alt="Two-Step RaR" width="600">
+</p>
+
+#### Validate Step
+<p align="center">
   <img src="figures/cove_prompting_flow_detailed.png" alt="CoVe" width="600">
+</p>
+
+#### Teach Step
+<p align="center">
   <img src="figures/xmi_one_shot_generation_prompt.png" alt="One-Shot CoT" width="600">
 </p>
 
