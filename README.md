@@ -14,6 +14,8 @@ These materials are intended to provide further context and support the methodol
   <img src="figures/two_step_prompting_flow_detailed.png" alt="Two-Step RaR" width="600">
 </p>
 
+**Description:** []
+
 #### Validate Step
 <p align="center">
   <img src="figures/cove_prompting_flow_detailed.png" alt="CoVe" width="600">
@@ -29,11 +31,8 @@ These materials are intended to provide further context and support the methodol
   <img src="figures/xmi_template_figure_color.png" alt="XML File Template" width="600">
 </p>
 
-**Description:** [Brief description of the figure.]
-
 ## Related Publication
 
-**Paper:** [Full Paper Title]  
-**Authors:** [Author Names]  
-**Publication:** [Conference/Journal, Year]  
-**Link:** [DOI or Publication URL]
+**Paper:** [Assess-Teach-Validate (ATV) Framework: A Structured Approach to Prompt Engineering for Exploring System Design with Large Language Model]  
+**Authors:** [Seng Jhing Goh, Siddhartha Bhattacharyya]  
+**Publication:** [ICAAIIA/IJCA, 2026] 
