@@ -4,7 +4,7 @@ description: "Assess–Teach–Validate Framework:
   A Structured Approach to Prompt Engineering
   for Exploring System Design with LLMs"
 
-theme: jekyll-theme-cayman
+theme: jekyll-theme-primer
 
 show_downloads: false
 
